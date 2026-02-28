@@ -1,0 +1,6 @@
+﻿# No external dependencies required for now.
+PyPDF2
+python-docx
+chardet 
+openai 
+python-dotenv
